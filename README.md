@@ -1,8 +1,8 @@
-# Laravel Horizon Payments Demo
+# Payments Demo
 
 A comprehensive Laravel application demonstrating payment webhook processing with queue management using Laravel Horizon.
 
-[![Laravel](https://img.shields.io/badge/Laravel-11.x-red.svg)](https://laravel.com)
+[![Laravel](https://img.shields.io/badge/Laravel-12.x-red.svg)](https://laravel.com)
 [![PHP](https://img.shields.io/badge/PHP-8.3+-blue.svg)](https://php.net)
 [![Docker](https://img.shields.io/badge/Docker-Ready-blue.svg)](https://docker.com)
 [![Horizon](https://img.shields.io/badge/Laravel-Horizon-orange.svg)](https://laravel.com/docs/horizon)
@@ -34,7 +34,7 @@ A comprehensive Laravel application demonstrating payment webhook processing wit
 
     ```bash
     git clone <repository-url>
-    cd horizon-payments-demo
+    cd payments-demo
     ```
 
 2. **Start the Docker environment**

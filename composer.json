@@ -1,9 +1,15 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "laravel/laravel",
+    "name": "payments-demo/payments-demo",
     "type": "project",
-    "description": "The skeleton application for the Laravel framework.",
-    "keywords": ["laravel", "framework"],
+    "description": "Laravel application demonstrating payment webhook processing with Laravel Horizon.",
+    "keywords": [
+        "laravel",
+        "payments",
+        "webhooks",
+        "horizon",
+        "stripe"
+    ],
     "license": "MIT",
     "require": {
         "php": "^8.2",
